@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-29T18:10:23",
+  "description": "## 1.0.0 (2026-12-29)\n\n### ✨ New Features\n\n* First public release, with three patches for Vivi 1.0.127 ([118b9b3](https://github.com/ursus-lv/vivi-patches/commit/118b9b3364c808e4bd58423aa263f8c134609271))",
+  "download_url": "https://github.com/ursus-lv/vivi-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0"
 }
