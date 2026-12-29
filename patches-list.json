@@ -1,5 +1,104 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "English text corrections",
+      "description": "Corrects mistakes in the English texts of the app, such as the button that leads to the station, which is in Latvian.",
+      "default": true,
+      "category": "Texts",
+      "compatiblePackages": [
+        {
+          "packageName": "com.pv.vivi",
+          "name": "Vivi Latvija",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#F7B500",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.0.127",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Smaller elements",
+      "description": "Makes everything in the app smaller, so that more fits on the screen. The size can be changed in the options of the patch.",
+      "default": true,
+      "category": "Display",
+      "compatiblePackages": [
+        {
+          "packageName": "com.pv.vivi",
+          "name": "Vivi Latvija",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#F7B500",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.0.127",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "size",
+          "title": "Size",
+          "description": "Size of the elements in percent of the original, from 50 to 100.",
+          "required": true,
+          "type": "kotlin.Int",
+          "default": 85,
+          "values": {
+            "95 %": 95,
+            "90 %": 90,
+            "85 %": 85,
+            "80 %": 80,
+            "75 %": 75,
+            "70 %": 70
+          }
+        }
+      ]
+    },
+    {
+      "name": "Suggestions above the field",
+      "description": "Opens the station suggestions of the route search above the field if there is more space than between the field and the keyboard, and keeps them out from under the keyboard.",
+      "default": true,
+      "category": "Display",
+      "compatiblePackages": [
+        {
+          "packageName": "com.pv.vivi",
+          "name": "Vivi Latvija",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#F7B500",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.0.127",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
 }
